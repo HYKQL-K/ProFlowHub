@@ -11,12 +11,12 @@
 
 <!-- Badges -->
 <p align="center">
-  <img src="https://img.shields.io/github/stars/hykql/proflowhub?style=for-the-badge&logo=github" />
-  <img src="https://img.shields.io/github/forks/hykql/proflowhub?style=for-the-badge" />
+  <img src="https://img.shields.io/github/stars/HYKQL-K/ProFlowHub?style=for-the-badge&logo=github" />
+  <img src="https://img.shields.io/github/forks/HYKQL-K/ProFlowHub?style=for-the-badge" />
   <img src="https://img.shields.io/badge/License-MIT-blue?style=for-the-badge" />
   <img src="https://img.shields.io/badge/ProFlowHub-Open%20Source-brightgreen?style=for-the-badge" />
   <img src="https://img.shields.io/badge/Demo-Online-orange?style=for-the-badge" />
-</p>
+  </p>
 
 ---
 
