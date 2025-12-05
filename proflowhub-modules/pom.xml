@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0 http://maven.apache.org/xsd/maven-4.0.0.xsd">
+    <modelVersion>4.0.0</modelVersion>
+    <parent>
+        <groupId>com.hykql.proflowhub-cloud</groupId>
+        <artifactId>proflowhub</artifactId>
+        <version>0.0.1</version>
+    </parent>
+
+    <modules>
+        <module>proflowhub-system</module>
+        <module>proflowhub-gen</module>
+        <module>proflowhub-job</module>
+        <module>proflowhub-project</module>
+        <module>proflowhub-workflow</module>
+    </modules>
+
+    <artifactId>proflowhub-modules</artifactId>
+    <packaging>pom</packaging>
+
+    <description>
+        proflowhub-modules业务模块
+    </description>
+
+
+
+</project>

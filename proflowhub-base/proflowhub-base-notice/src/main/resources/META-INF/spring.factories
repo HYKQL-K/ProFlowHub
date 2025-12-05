@@ -1,0 +1,6 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.base.notice.consumer.OAMessageConsumer,\
+com.hykql.proflowhub.base.notice.service.impl.WorkWxUtilsServiceImpl,\
+com.hykql.proflowhub.base.notice.utils.PublicUtil,\
+com.hykql.proflowhub.base.notice.utils.RocketMqUtils,\
+com.hykql.proflowhub.base.notice.utils.MessageUtils

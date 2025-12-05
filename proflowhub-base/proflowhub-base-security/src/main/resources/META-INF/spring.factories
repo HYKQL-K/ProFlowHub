@@ -1,0 +1,11 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.base.security.aspect.InnerAuthAspect,\
+com.hykql.proflowhub.base.security.aspect.PreAuthorizeAspect,\
+com.hykql.proflowhub.base.security.service.TokenService,\
+com.hykql.proflowhub.base.security.handle.GlobalExceptionHandler,\
+com.hykql.proflowhub.base.security.config.WebMvcConfig,\
+com.hykql.proflowhub.base.security.aspect.LogAspect,\
+com.hykql.proflowhub.base.core.config.ResourcesConfig,\
+com.hykql.proflowhub.base.security.service.redisson.RedissonDistributedLock,\
+com.hykql.proflowhub.base.security.aspect.DistributedLockAspect,\
+com.hykql.proflowhub.base.security.config.RedissonConfig

@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.api.workflow.factory.DeployFeignFallbackFactory,\
+com.hykql.proflowhub.api.workflow.factory.ProcessFeignFallbackFactory

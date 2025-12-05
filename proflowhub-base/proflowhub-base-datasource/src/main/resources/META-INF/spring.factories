@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.base.datasource.properties.DruidProperties,\
+com.hykql.proflowhub.base.datasource.config.DruidConfig

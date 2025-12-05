@@ -1,0 +1,3 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.api.system.factory.UserFeginFallbackFactory,\
+com.hykql.proflowhub.api.system.factory.LogFeignFallbackFactory

@@ -1,0 +1,11 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.base.core.utils.spring.SpringUtils,\
+com.hykql.proflowhub.base.core.config.ProFlowHubConfig,\
+com.hykql.proflowhub.base.core.config.MetaObjectHandlerConfig,\
+com.hykql.proflowhub.base.core.aspectj.RateLimiterAspect,\
+com.hykql.proflowhub.base.core.config.JacksonConfig,\
+com.hykql.proflowhub.base.core.config.MybatisPlusConfig,\
+com.hykql.proflowhub.base.core.config.ServerConfig,\
+com.hykql.proflowhub.base.core.config.ThreadPoolConfig,\
+com.hykql.proflowhub.base.core.config.redis.RedisConfig,\
+com.hykql.proflowhub.base.core.config.redis.RedisService

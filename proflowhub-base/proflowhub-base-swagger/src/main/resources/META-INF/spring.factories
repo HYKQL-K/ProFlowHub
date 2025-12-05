@@ -1,0 +1,4 @@
+org.springframework.boot.autoconfigure.EnableAutoConfiguration=\
+com.hykql.proflowhub.base.swagger.config.SwaggerAutoConfiguration,\
+com.hykql.proflowhub.base.swagger.config.SwaggerWebConfiguration,\
+com.hykql.proflowhub.base.swagger.config.SwaggerBeanPostProcessor
